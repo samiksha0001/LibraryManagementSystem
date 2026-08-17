@@ -1,0 +1,11 @@
+# NetBeans
+/nbproject/private/
+/build/
+/dist/
+
+# Compiled Java files
+*.class
+
+# IDE/user-specific files
+/.idea/
+.vscode/
